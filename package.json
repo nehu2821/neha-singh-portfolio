@@ -1,0 +1,14 @@
+{
+  "name": "fullstack-dev-portfolio",
+  "version": "1.0.0",
+  "description": "Full stack developer portfolio — Express backend + animated frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

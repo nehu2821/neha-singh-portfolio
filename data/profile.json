@@ -1,0 +1,310 @@
+{
+  "name": "Neha Singh",
+  "role": "Full Stack Developer & AI Engineer",
+  "roles": [
+    "Full Stack Developer",
+    "MERN Stack Developer",
+    "AI Quality Lead · LLM Evaluation",
+    "RAG Chatbot Builder",
+    "Prompt Engineer"
+  ],
+  "tagline": "I build fast, responsive web apps with the MERN stack and help make AI models smarter through LLM evaluation, prompt engineering and RLHF.",
+  "location": "Gurugram, Haryana, India",
+  "email": "nehasingh1282@gmail.com",
+  "resumeUrl": "/Neha_Singh_Resume.pdf",
+  "socials": {
+    "github": "https://github.com/nehu2821",
+    "linkedin": "https://www.linkedin.com/in/neha-singh-462749217"
+  },
+  "about": "I'm a Computer Science graduate from BIT Mesra (CGPA 8.28) who works where web development meets AI. At Livpure Smart I built React interfaces that cut bounce rate by 25% and improved app performance by 30%. Today, as AI Quality Lead at Ethara.AI, I evaluate LLM responses, engineer prompts and curate data for SFT and RLHF pipelines. I enjoy shipping clean, user-friendly products and making AI systems more reliable.",
+  "stats": [
+    {
+      "label": "Years in Industry",
+      "value": 2,
+      "suffix": "+"
+    },
+    {
+      "label": "CGPA · BIT Mesra",
+      "value": 8.28,
+      "decimals": 2
+    },
+    {
+      "label": "Bounce Rate Reduced",
+      "value": 25,
+      "suffix": "%"
+    },
+    {
+      "label": "Live Projects",
+      "value": 4,
+      "suffix": "+"
+    }
+  ],
+  "skills": [
+    {
+      "group": "AI / LLM Engineering",
+      "icon": "🧠",
+      "items": [
+        "Python",
+        "Prompt Engineering",
+        "LLM Evaluation",
+        "RAG",
+        "Embeddings",
+        "SFT",
+        "RLHF"
+      ]
+    },
+    {
+      "group": "AI Frameworks",
+      "icon": "🤖",
+      "items": [
+        "PyTorch",
+        "Hugging Face Transformers",
+        "LangChain",
+        "LlamaIndex",
+        "scikit-learn"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "icon": "🎨",
+      "items": [
+        "React.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Responsive Design"
+      ]
+    },
+    {
+      "group": "Backend & Deployment",
+      "icon": "⚙️",
+      "items": [
+        "Node.js",
+        "Express",
+        "FastAPI",
+        "REST APIs",
+        "MongoDB",
+        "PostgreSQL",
+        "JWT Auth",
+        "Docker",
+        "CI/CD"
+      ]
+    },
+    {
+      "group": "Tools & Platforms",
+      "icon": "🛠️",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Postman",
+        "Figma",
+        "Jira",
+        "Vercel",
+        "Netlify"
+      ]
+    },
+    {
+      "group": "Evaluation & Data",
+      "icon": "📊",
+      "items": [
+        "Python Eval Scripts",
+        "JSON / JSONL",
+        "Data Validation",
+        "Accuracy Analysis",
+        "Error Analysis"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "period": "Feb 2026 — Present",
+      "title": "AI Quality Lead (LLM Evaluation)",
+      "company": "Ethara.AI · On-site",
+      "points": [
+        "Evaluate LLM responses for factual accuracy, relevance, reasoning quality and instruction adherence",
+        "Design and optimise prompts with structured prompt-engineering techniques",
+        "Support SFT & RLHF pipelines: data curation, annotation, preference evaluation and dataset QA",
+        "Run error analysis to catch hallucinations, reasoning failures and instruction-following errors",
+        "Work with AI Ops and research teams to refine evaluation workflows and annotation standards"
+      ]
+    },
+    {
+      "period": "Jun 2024 — Oct 2025",
+      "title": "Frontend Developer",
+      "company": "Livpure Smart · On-site",
+      "points": [
+        "Built dynamic React.js components that reduced bounce rate by 25%",
+        "Improved application performance by 30% through better state management and refactoring",
+        "Integrated with Node.js backends and REST APIs, plus third-party APIs and authentication",
+        "Delivered cross-browser compatible, mobile-first responsive designs"
+      ]
+    },
+    {
+      "period": "2020 — 2024",
+      "title": "B.Tech, Computer Science & Engineering",
+      "company": "Birla Institute of Technology, Mesra · Ranchi",
+      "points": [
+        "Graduated with a CGPA of 8.28"
+      ]
+    },
+    {
+      "period": "May 2021 — May 2024",
+      "title": "Volunteer",
+      "company": "Dristi NGO",
+      "points": [
+        "Taught and mentored underprivileged students in the local community",
+        "Ran workshops on basic computer education and communication skills"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "StudyNotion",
+      "featured": true,
+      "description": "Full-stack e-learning platform with course management, student and instructor dashboards, JWT auth with role-based access, and Razorpay payments for course purchases.",
+      "tags": [
+        "fullstack"
+      ],
+      "tech": [
+        "React.js",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "Razorpay"
+      ],
+      "gradient": "linear-gradient(135deg,#6366f1,#ec4899)",
+      "emoji": "🎓",
+      "live": "https://studynotion-frontend.vercel.app/",
+      "code": ""
+    },
+    {
+      "id": 2,
+      "title": "DarGlobal AI Chatbot",
+      "featured": true,
+      "description": "Q&A chatbot that answers questions from the public pages of DarGlobal and Wasalt and links to the source of every answer, a retrieval-augmented (RAG) assistant.",
+      "tags": [
+        "ai",
+        "fullstack"
+      ],
+      "tech": [
+        "Python",
+        "RAG",
+        "Embeddings",
+        "LLM",
+        "Render"
+      ],
+      "gradient": "linear-gradient(135deg,#0ea5e9,#22d3ee)",
+      "emoji": "🤖",
+      "live": "https://darglobal-chatbot-79ar.onrender.com/",
+      "code": ""
+    },
+    {
+      "id": 3,
+      "title": "Restaurant Reservation",
+      "featured": true,
+      "description": "MERN stack web app for restaurant table reservations, with a React (Vite) frontend and a Node/Express + MongoDB backend.",
+      "tags": [
+        "fullstack"
+      ],
+      "tech": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "gradient": "linear-gradient(135deg,#f97316,#ef4444)",
+      "emoji": "🍽️",
+      "live": "https://mern-stack-restaurant-reservation.vercel.app/",
+      "code": ""
+    },
+    {
+      "id": 4,
+      "title": "Delicious Chocolate",
+      "description": "Themed brand website for a chocolate shop with an appetising, responsive layout.",
+      "tags": [
+        "frontend"
+      ],
+      "tech": [
+        "HTML",
+        "CSS"
+      ],
+      "gradient": "linear-gradient(135deg,#f59e0b,#b45309)",
+      "emoji": "🍫",
+      "live": "https://delicious-chocolate-github-io.vercel.app/",
+      "code": "https://github.com/nehu2821/Delicious-Chocolate.github.io"
+    },
+    {
+      "id": 5,
+      "title": "Razorpay Clone",
+      "description": "Pixel-perfect, fully responsive recreation of Razorpay's payment gateway UI using grid, flexbox and clean modular CSS.",
+      "tags": [
+        "frontend"
+      ],
+      "tech": [
+        "HTML",
+        "Tailwind CSS",
+        "JavaScript"
+      ],
+      "gradient": "linear-gradient(135deg,#3b82f6,#6366f1)",
+      "emoji": "💳",
+      "live": "",
+      "code": "https://github.com/nehu2821/razorpay"
+    },
+    {
+      "id": 6,
+      "title": "Parallax Website",
+      "description": "Visually rich landing page with layered parallax scrolling effects.",
+      "tags": [
+        "frontend"
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "gradient": "linear-gradient(135deg,#10b981,#84cc16)",
+      "emoji": "🏔️",
+      "live": "",
+      "code": "https://github.com/nehu2821/parallax"
+    },
+    {
+      "id": 7,
+      "title": "Product Carousel",
+      "description": "Interactive, responsive product carousel component for showcasing items.",
+      "tags": [
+        "frontend"
+      ],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "gradient": "linear-gradient(135deg,#8b5cf6,#06b6d4)",
+      "emoji": "🛍️",
+      "live": "",
+      "code": "https://github.com/nehu2821/ProductCarousel.github.io"
+    }
+  ],
+  "services": [
+    {
+      "icon": "💻",
+      "title": "Full Stack Web Apps",
+      "text": "End-to-end MERN applications: responsive React UIs, secure REST APIs, auth, payments and deployment."
+    },
+    {
+      "icon": "🤖",
+      "title": "AI Chatbots & RAG",
+      "text": "Chatbots that answer from your own content with source links, built with embeddings and retrieval pipelines."
+    },
+    {
+      "icon": "🧪",
+      "title": "LLM Evaluation",
+      "text": "Rubric-based evaluation, prompt engineering, error analysis and data curation for SFT & RLHF."
+    }
+  ]
+}

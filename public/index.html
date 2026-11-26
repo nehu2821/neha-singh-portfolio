@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neha Singh — Full Stack Developer &amp; AI Engineer</title>
+  <meta name="description" content="Neha Singh — Full Stack (MERN) Developer and AI Quality Lead. Projects, skills, experience and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <meta property="og:title" content="Neha Singh — Full Stack Developer &amp; AI Engineer" />
+  <meta property="og:description" content="MERN stack developer and AI Quality Lead based in Gurugram. Projects, skills, experience and contact." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#07070d" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="blob b1" aria-hidden="true"></div>
+  <div class="blob b2" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo"><span class="logo-bracket">&lt;</span><span id="logoName">Dev</span><span class="logo-bracket"> /&gt;</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="btn btn-sm">Hire Me</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <div class="badge"><span class="dot"></span> Open to new opportunities · Gurugram</div>
+        <h1>Hi, I'm <span class="grad" id="heroName">…</span></h1>
+        <h2 class="typed-wrap"><span id="typed"></span><span class="caret">|</span></h2>
+        <p class="lead" id="tagline"></p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn">View My Work →</a>
+          <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+        </div>
+        <div class="socials" id="socials"></div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="code-card tilt">
+          <div class="code-head"><i></i><i></i><i></i><span>developer.js</span></div>
+<pre class="code"><code><span class="k">const</span> <span class="v">developer</span> = {
+  name: <span class="s" id="codeName">"..."</span>,
+  stack: [<span class="s">"React"</span>, <span class="s">"Node"</span>, <span class="s">"Python"</span>],
+  ai: [<span class="s">"LLM Eval"</span>, <span class="s">"RLHF"</span>, <span class="s">"RAG"</span>],
+  college: <span class="s">"BIT Mesra"</span>,
+  coffee: <span class="n">Infinity</span>,
+  <span class="f">hire</span>() {
+    <span class="k">return</span> <span class="s">"Let's build 🚀"</span>;
+  }
+};</code></pre>
+          <div class="api-status"><span class="pulse"></span> API <b id="apiStatus">checking…</b></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head reveal"><span class="eyebrow">01 · About</span><h2>From code to <span class="grad">impact</span></h2></div>
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <p id="aboutText"></p>
+          <div class="about-meta">
+            <span>📍 <b id="location"></b></span>
+            <span>✉️ <b id="emailText"></b></span>
+          </div>
+          <a class="btn btn-ghost" id="resumeBtn" href="#">Download Resume ↓</a>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+      <div class="services" id="services"></div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head reveal"><span class="eyebrow">02 · Skills</span><h2>My <span class="grad">tech stack</span></h2></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+      <div class="marquee reveal"><div class="marquee-track" id="marquee"></div></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal"><span class="eyebrow">03 · Projects</span><h2>Featured <span class="grad">work</span></h2></div>
+      <div class="filters reveal" id="filters">
+        <button class="chip active" data-tag="all">All</button>
+        <button class="chip" data-tag="fullstack">Full Stack</button>
+        <button class="chip" data-tag="ai">AI / Chatbots</button>
+        <button class="chip" data-tag="frontend">Frontend</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-head reveal"><span class="eyebrow">04 · Experience</span><h2>Experience &amp; <span class="grad">education</span></h2></div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="section-head reveal"><span class="eyebrow">05 · Contact</span><h2>Let's build something <span class="grad">great</span></h2></div>
+      <div class="contact-wrap glass reveal">
+        <div class="contact-info">
+          <h3>Have an opportunity or idea?</h3>
+          <p>Whether it's a role, a freelance project or a collaboration, send me a message and I'll get back to you soon.</p>
+          <ul>
+            <li>💻 Full-stack web development</li>
+            <li>🧠 LLM evaluation &amp; prompt engineering</li>
+            <li>✉️ <a href="mailto:nehasingh1282@gmail.com" style="color:var(--a2)">nehasingh1282@gmail.com</a></li>
+          </ul>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="row">
+            <label>Name<input name="name" required maxlength="80" placeholder="Your name" /><small class="err" data-for="name"></small></label>
+            <label>Email<input name="email" type="email" required maxlength="120" placeholder="you@email.com" /><small class="err" data-for="email"></small></label>
+          </div>
+          <label>Subject<input name="subject" maxlength="120" placeholder="Project / Job / Collab" /><small class="err" data-for="subject"></small></label>
+          <label>Message<textarea name="message" rows="5" required maxlength="2000" placeholder="Tell me about the role or project…"></textarea><small class="err" data-for="message"></small></label>
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button class="btn btn-block" type="submit" id="submitBtn"><span>Send Message</span> ✈️</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-links"><a href="https://github.com/nehu2821" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/neha-singh-462749217" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:nehasingh1282@gmail.com">Email</a><a href="/Neha_Singh_Resume.pdf" download>Resume</a></div>
+    <p>© <span id="year"></span> <span id="footName"></span> · Built with Node.js, Express &amp; ❤️</p>
+    <p class="muted">👀 <span id="visits">—</span> visits</p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

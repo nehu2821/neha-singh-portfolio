@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Admin — Messages</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .wrap { max-width: 980px; margin: 0 auto; padding: 3rem 5vw; }
+    .login { max-width: 420px; margin: 18vh auto; padding: 2.4rem; display: grid; gap: 1rem; }
+    .top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem; }
+    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem; }
+    .kpi { padding: 1.3rem; } .kpi b { font-size: 2rem; display: block; }
+    .msg { padding: 1.4rem 1.6rem; margin-bottom: 1rem; display: grid; gap: .5rem; border-left: 3px solid var(--a1); }
+    .msg.read { border-left-color: var(--border); opacity: .75; }
+    .msg header { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .msg time { font-family: var(--mono); font-size: .8rem; color: var(--muted); }
+    .msg p { white-space: pre-wrap; color: #c8c8d8; }
+    .actions { display: flex; gap: .6rem; }
+    .actions button { font: inherit; font-size: .85rem; padding: .35rem .9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; }
+    .actions button:hover { border-color: var(--a2); }
+    .actions .del:hover { border-color: #f43f5e; color: #fb7185; }
+    .empty { text-align: center; color: var(--muted); padding: 3rem; }
+    @media (max-width: 600px) { .kpis { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="bg-grid"></div><div class="blob b1"></div>
+
+  <form class="login glass" id="login">
+    <h2>🔐 Admin <span class="grad">Login</span></h2>
+    <p class="muted">Apna ADMIN_KEY daalein (.env file wala)</p>
+    <input type="password" id="key" placeholder="Admin key" required />
+    <button class="btn">Login</button>
+    <small class="err" id="loginErr"></small>
+  </form>
+
+  <div class="wrap" id="dash" hidden>
+    <div class="top">
+      <h1>📩 <span class="grad">Messages</span></h1>
+      <div class="actions"><button id="refresh">↻ Refresh</button><button id="logout">Logout</button><a href="/" class="btn btn-sm">View site</a></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi glass"><b id="kTotal">0</b><span class="muted">Total messages</span></div>
+      <div class="kpi glass"><b id="kUnread" class="grad">0</b><span class="muted">Unread</span></div>
+      <div class="kpi glass"><b id="kVisits">0</b><span class="muted">Site visits</span></div>
+    </div>
+    <div id="list"></div>
+  </div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let KEY = sessionStorage.getItem('adminKey') || '';
+const api = (url, opts = {}) => fetch(url, { ...opts, headers: { 'x-admin-key': KEY, ...(opts.headers || {}) } });
+
+async function load() {
+  const res = await api('/api/admin/messages');
+  if (res.status === 401) { sessionStorage.removeItem('adminKey'); $('#login').hidden = false; $('#dash').hidden = true; if (KEY) $('#loginErr').textContent = 'Galat key ❌'; return; }
+  const d = await res.json();
+  $('#login').hidden = true; $('#dash').hidden = false;
+  $('#kTotal').textContent = d.total; $('#kUnread').textContent = d.unread; $('#kVisits').textContent = d.visits;
+  $('#list').innerHTML = d.messages.length ? d.messages.map(m => `
+    <article class="msg glass ${m.read ? 'read' : ''}">
+      <header><div><b>${esc(m.name)}</b> · <a href="mailto:${esc(m.email)}" style="color:var(--a2)">${esc(m.email)}</a></div><time>${new Date(m.createdAt).toLocaleString('en-IN')}</time></header>
+      <div><b>${esc(m.subject)}</b></div>
+      <p>${esc(m.message)}</p>
+      <div class="actions">
+        <button data-read="${m.id}">${m.read ? 'Mark unread' : 'Mark read ✓'}</button>
+        <a href="mailto:${esc(m.email)}?subject=Re: ${encodeURIComponent(m.subject)}"><button>Reply ↩</button></a>
+        <button class="del" data-del="${m.id}">Delete</button>
+      </div>
+    </article>`).join('') : '<div class="empty glass">Abhi koi message nahi aaya 📭</div>';
+}
+
+$('#login').onsubmit = e => { e.preventDefault(); KEY = $('#key').value; sessionStorage.setItem('adminKey', KEY); load(); };
+$('#logout').onclick = () => { sessionStorage.removeItem('adminKey'); KEY = ''; location.reload(); };
+$('#refresh').onclick = load;
+$('#list').onclick = async e => {
+  const r = e.target.dataset.read, d = e.target.dataset.del;
+  if (r) { await api(`/api/admin/messages/${r}/read`, { method: 'PATCH' }); load(); }
+  if (d && confirm('Is message ko delete karein?')) { await api(`/api/admin/messages/${d}`, { method: 'DELETE' }); load(); }
+};
+if (KEY) load();
+</script>
+</body>
+</html>
